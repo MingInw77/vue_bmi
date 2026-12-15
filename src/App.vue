@@ -1,5 +1,5 @@
 <template>
-  <h1>โปรเเกรมคำนวน BMI</h1>
+  <h1>โปรเเกรมคำนวน BMI V1.0</h1>
   กรุณาป้อนน้ำหนัก
   <input type="textbox" v-model="weight">
   <br><br>
